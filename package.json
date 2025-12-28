@@ -1,0 +1,27 @@
+{
+  "name": "inspection-app-server",
+  "version": "1.0.0",
+  "description": "Backend server for the inspection checklist application.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^7.3.6",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.11.3",
+    "html-pdf": "^3.0.1",
+    "nodemailer": "^6.9.13"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10"
+  }
+}

@@ -1,0 +1,26 @@
+/* app/globals.css */
+
+/*
+  Remove all the default TailwindCSS imports and custom styles here.
+  Material-UI's CssBaseline will handle most of the resets and base styles.
+  We will keep only essential overrides or general styles here.
+*/
+
+html, body {
+  height: 100%; /* Ensure html and body take full height */
+  margin: 0;
+  padding: 0;
+  /* Prevent default browser margins/padding that might conflict */
+}
+
+/* Optional: If you want to set a very basic default font or background */
+body {
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure the root element for Next.js also takes full height for proper layout */
+#__next {
+  height: 100%;
+}

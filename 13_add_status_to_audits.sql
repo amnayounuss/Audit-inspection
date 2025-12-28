@@ -1,0 +1,2 @@
+ALTER TABLE audits
+ADD COLUMN status VARCHAR(20) DEFAULT 'draft';
